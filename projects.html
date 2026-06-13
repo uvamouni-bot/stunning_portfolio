@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+<nav>
+<h1>Mouni</h1>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+ <button id="theme-toggle">🌙</button>
+</nav>
+</header>
+
+<section class="container">
+
+<h2>My Projects</h2>
+
+<div class="projects-grid">
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Created using HTML5, CSS3 and responsive design.</p>
+</div>
+
+<div class="card">
+<h3>Student Management System</h3>
+<p>C++ console application with file handling.</p>
+</div>
+
+<div class="card">
+<h3>Hotel Reservation System</h3>
+<p>Java OOP project for booking hotel rooms.</p>
+</div>
+
+<div class="card">
+<h3>Image Gallery</h3>
+<p>Interactive image gallery with JavaScript.</p>
+</div>
+
+<div class="card">
+<h3>Tic Tac Toe Game</h3>
+<p>Console based C++ game.</p>
+</div>
+
+<div class="card">
+<h3>Calculator</h3>
+<p>Simple calculator using HTML, CSS and JavaScript.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Mouni Portfolio</p>
+</footer>
+<script>
+const toggleBtn = document.getElementById("theme-toggle");
+
+if (localStorage.getItem("theme") === "dark") {
+    document.body.classList.add("dark-mode");
+}
+
+toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    if (document.body.classList.contains("dark-mode")) {
+        localStorage.setItem("theme", "dark");
+    } else {
+        localStorage.setItem("theme", "light");
+    }
+});
+</script>
+</body>
+</html>
